@@ -1,4 +1,7 @@
+<center>
+
 # Enhanced Attack Indicator Reborn
+</center>
 
 Enhanced Attack Indicator Reborn is a **Fabric** and **NeoForge** mod for Minecraft 1.21.11 and later that shows the attack indicator progress on more actions. This is a fork of the original [**Enhanced Attack Indicator**](https://modrinth.com/mod/enhanced-attack-indicator) mod, which is no longer receiving updates for new versions of Minecraft.
 
@@ -16,7 +19,7 @@ Other Features:
 * Ability to disable pickaxe and shovel weapon cooldowns
 * Ability to disable axe weapon cooldowns
 
-> Bugfix **MC-118740** from Debugify mod breaks **Enhanced Attack Indicator Reborn**! Disable it for correct mod working!
+> Bugfix **MC-118740** from Debugify mod breaks **Enhanced Attack Indicator Reborn**! Disable it for the mod to work correctly.
 
 ---
 <center>
